@@ -1,0 +1,162 @@
+/* Background setup */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+body{
+   min-height: 100vh;
+   display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login-title{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.title{
+  display: flex;
+  align-items: center;
+  
+}
+
+/* Main Card — made larger */
+.login-card {
+  background: #fff;
+  width: 560px;              /* ⬅️ increased from 380px */
+  padding: 50px 40px;        /* ⬅️ more padding */
+  border-radius: 20px;       /* ⬅️ slightly larger rounded corners */
+  box-shadow: 0 3px 18px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+/* Title */
+.login-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;           /* ⬅️ slightly bigger text */
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+  gap: 10px;
+}
+
+.login-icon {
+  color: #6c5ce7;
+  font-size: 34px;
+}
+
+.login-subtitle {
+  color: #8c8c8c;
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+/* Welcome section */
+.welcome-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1a1a1a;
+}
+
+.welcome-text {
+  color: #8c8c8c;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+
+/* Tabs */
+.tab-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f6f6f9;
+  padding: 8px;
+  border-radius: 12px;
+  margin-bottom: 0;             /* ⬅️ removed bottom gap completely */
+  gap: 8px;
+}
+
+/* Each tab */
+.tab-container p {
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 12px 0;
+  border-radius: 10px;
+  color: #555;
+  background: transparent;
+  margin: 0;                    /* ⬅️ removes default <p> tag margin */
+  line-height: 1;               /* ⬅️ prevents vertical extra space */
+}
+
+/* Active tab (e.g. Sign Up) */
+.tab-container p:last-child {
+  background-color: #fff;
+  box-shadow: 0 0 0 1px #ddd;
+  color: #1a1a1a;
+}
+
+/* Remove any top margin on next element */
+.welcome-title,
+.login-form {
+  margin-top: 10px;             /* ⬅️ soft spacing, not big gap */
+}
+
+
+/* Form */
+.login-form {
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 16px;       /* ⬅️ slightly bigger input fields */
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.form-input:focus {
+  border-color: #6c5ce7;
+  box-shadow: 0 0 0 2px rgba(108, 92, 231, 0.2);
+}
+
+/* Button */
+.submit-btn {
+  width: 100%;
+  background: #6c5ce7;
+  color: #fff;
+  padding: 14px 0;          
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 14px;
+}
+
+.submit-btn:hover {
+  background: #5b4ae0;
+}

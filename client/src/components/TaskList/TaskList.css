@@ -1,0 +1,128 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: #f8f9ff; /* match your theme */
+  font-family: "Inter", sans-serif;
+}
+
+.sidebar-container {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  width: 100vw;  /* full width viewport */
+  height: 100vh; /* full height viewport */
+  background-color: #f8f9ff;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+
+/* Hidden checkbox */
+.sidebar-checkbox {
+  display: none;
+}
+
+/* === LEFT SIDEBAR === */
+.left-side {
+  width: 250px;
+  background-color: #ffffff;  /* white like login card */
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s ease, padding 0.4s ease;
+  transform: translateX(0);
+  border-right: 2px solid #ececff; /* soft border line */
+  box-shadow: 2px 0 8px rgba(108, 92, 231, 0.05);
+}
+
+.left-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+/* Brand Title */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #6c5ce7; /* purple accent */
+  margin-bottom: 1rem;
+}
+
+/* Menu items */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  color: #6c5ce7;
+}
+
+.left-top hr {
+  width: 100%;
+  height: 1px;
+  background-color: #ececff;
+  border: none;
+  margin: 0.8rem 0;
+}
+
+/* Logout */
+.left-bottom {
+  margin-top: auto;
+}
+
+.logout {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ff5c5c;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout:hover {
+  opacity: 0.8;
+}
+
+/* === RIGHT SIDE === */
+.right-side {
+  flex-grow: 1;
+  padding: 1.5rem;
+  width: 100%;
+  background-color: #f8f9ff; /* consistent with login bg */
+  border-radius: 10px;
+  transition: all 0.2s ease-in;
+}
+
+.sidebar-toggle {
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #6c5ce7;
+}
+
+/* Checkbox toggle behavior */
+.sidebar-checkbox:checked ~ .left-side {
+  width: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.sidebar-checkbox:checked ~ .right-side {
+  width: 100%;
+  flex-grow: 1;
+}

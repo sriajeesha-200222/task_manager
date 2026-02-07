@@ -1,0 +1,232 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* full layout */
+.sidebar-container {
+  display: flex;
+  height: 100vh;
+  background-color: #f9f9fb; /* light gray background */
+}
+
+/* sidebar */
+.left-side {
+  width: 220px;
+  background-color: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #7c3aed;
+  margin-bottom: 2rem;
+  gap: 8px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #374151;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.menu-item:hover {
+  background-color: #f3f0ff;
+  color: #7c3aed;
+}
+
+.menu-item.active {
+  background-color: #7c3aed;
+  color: #fff;
+  font-weight: 600;
+}
+
+.left-bottom {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 1rem;
+}
+
+.logout {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ef4444;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.logout:hover {
+  opacity: 0.7;
+}
+
+/* right side */
+.right-side {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+  background-color: #f9f9fb;
+}
+
+.sidebar-toggle {
+  display: none;
+}
+
+/* dashboard styles */
+.dashboard-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* uniform cards for Total / Completed / Pending */
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 140px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(108, 99, 255, 0.15);
+}
+
+/* circular icons — consistent for all cards */
+.card .icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  font-size: 1.4rem;
+}
+
+/* color themes for each card */
+.card.total .icon {
+  background-color: #ede9fe;
+  color: #6c63ff;
+}
+.card.completed .icon {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+.card.pending .icon {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+.card h3 {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 0.25rem;
+}
+
+.card p {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* form section */
+.form {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem 1.8rem;
+  margin-top: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.form h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.form input,
+.form textarea,
+.form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #f9fafb;
+  outline: none;
+  margin-bottom: 1rem;
+  transition: 0.2s;
+}
+
+.form input:focus,
+.form textarea:focus,
+.form select:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+.form button {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.form button:hover {
+  background-color: #6d28d9;
+}
+
+/* dashboard heading */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.subtext {
+  color: #6b7280;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}

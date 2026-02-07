@@ -1,0 +1,132 @@
+* {
+  font-family: sans-serif;
+}
+
+.edit-task-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  backdrop-filter: blur(6px);
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.edit-task-modal {
+  background: #ffffff;
+  width: 42vw;
+  border-radius: 0.8vw;
+  box-shadow: 0 0 2vw rgba(0, 0, 0, 0.15);
+  padding: 2vw 2.5vw;
+  display: flex;
+  flex-direction: column;
+  font-family: "Inter", sans-serif;
+}
+
+.edit-task-form {
+  border: 0.1vw solid #d1d1d1;
+  padding: 1vw 2vw;
+  border-radius: 1vw;
+}
+
+.edit-task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1vw;
+}
+
+.edit-task-title {
+  font-size: 1.4vw;
+  font-weight: 400;
+  color: #1f1f1f;
+}
+
+.edit-task-close-btn {
+  background: none;
+  border: none;
+  font-size: 1.3vw;
+  cursor: pointer;
+  color: #444;
+}
+
+.edit-task-label {
+  display: block;
+  font-size: 0.95vw;
+  font-weight: 600;
+  color: #333;
+  margin-top: 1vw;
+  margin-bottom: 0.4vw;
+}
+
+.edit-task-input,
+.edit-task-textarea,
+.edit-task-select {
+  width: 100%;
+  border: 1px solid #d1d1d1;
+  border-radius: 0.5vw;
+  padding: 0.7vw 0.9vw;
+  font-size: 0.95vw;
+  font-weight: 400;
+  color: #333;
+  background: #f8f8f8;
+  transition: all 0.3s ease;
+}
+
+.edit-task-input:focus,
+.edit-task-textarea:focus,
+.edit-task-select:focus {
+  outline: 0.1vw solid #574fd6;
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 0.2vw rgba(108, 99, 255, 0.3);
+}
+
+.edit-task-textarea {
+  resize: none;
+  height: 7vw;
+}
+
+.edit-task-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2vw;
+}
+
+.edit-task-update-btn {
+  flex: 1;
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  border-radius: 0.5vw;
+  padding: 0.8vw 0;
+  font-size: 1vw;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-right: 1vw;
+}
+
+.edit-task-update-btn:hover {
+  background: #574fd6;
+}
+
+.edit-task-cancel-btn {
+  flex: 1;
+  background: #f4f4f4;
+  color: #333;
+  border: none;
+  border-radius: 0.5vw;
+  padding: 0.8vw 0;
+  font-size: 1vw;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.edit-task-cancel-btn:hover {
+  background: #e0e0e0;
+}
